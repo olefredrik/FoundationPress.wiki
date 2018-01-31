@@ -7,6 +7,6 @@ FoundationPress can actually run without (or minimal) issues on newer versions o
 
 | Version  |  NPM | OS  | Notes  | Issues  |
 |:-:|---|---|---|---|
-| 8.9.1  |  5.5.1 | Ubuntu 16.04  |   |   |
+| 8.9.x  |  5.5.1 | Ubuntu 16.04  |   |   |
 | 6.12.2  | 3.10.10  | Ubuntu 16.04  |   |   |
 |   |   |   |   |   |
